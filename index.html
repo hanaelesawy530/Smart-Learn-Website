@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eng _Hana Elesawy 👩🏻‍💻 | Smart Learn</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Splash Screen -->
+<div id="splash-screen">
+    <h1>Eng _Hana Elesawy 👩🏻‍💻</h1>
+</div>
+
+<!-- Main Content -->
+<div id="main-content" class="hidden">
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">
+            <img src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png" alt="Logo" class="logo-img">
+            <span>Eng _Hana Elesawy 👩🏻‍💻</span>
+        </div>
+        <ul>
+            <li><a href="#" class="nav-link">Home</a></li>
+            <li><a href="#" class="nav-link">Subjects</a></li>
+            <li><a href="#" class="nav-link">Quiz</a></li>
+            <li><a href="#" class="nav-link">Leaderboard</a></li>
+            <li><a href="#" class="nav-link">About</a></li>
+            <li><a href="#" class="nav-link">Contact</a></li>
+            <li><button id="lang-toggle">🇬🇧</button></li>
+        </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home">
+        <h2>Welcome to Smart Learn</h2>
+        <p>Summarize, Learn, and Grow with AI!</p>
+        <button id="start-btn">Start Learning 🚀</button>
+    </section>
+
+    <!-- Subjects Section -->
+    <section id="subjects" class="hidden">
+        <h2>Choose Your Subject or Upload a File</h2>
+        <select id="subject-select">
+            <option value="" disabled selected>Select Subject</option>
+            <option value="math">Math</option>
+            <option value="cs">Computer Science</option>
+            <option value="ai">Artificial Intelligence</option>
+        </select>
+        <input type="file" id="upload-pdf">
+        <button id="generate-summary">Generate Summary</button>
+    </section>
+
+    <!-- Summary Section -->
+    <section id="summary" class="hidden">
+        <h2>Here’s your summary:</h2>
+        <p id="summary-text">[Summary will appear here]</p>
+        <button id="explain-btn">Explain More</button>
+        <button id="start-quiz">Start Quiz 🧠</button>
+    </section>
+
+    <!-- Quiz Section -->
+    <section id="quiz" class="hidden">
+        <h2>Quiz</h2>
+        <div id="quiz-questions"></div>
+        <button id="submit-quiz">Submit Answers</button>
+    </section>
+
+    <!-- Result Section -->
+    <section id="result" class="hidden">
+        <h2>Your Score: <span id="score">0</span>/5 🎉</h2>
+        <p id="motivation">[Motivational message]</p>
+        <button id="try-again">Try Again</button>
+        <button id="back-home">Back to Home</button>
+    </section>
+
+    <!-- Leaderboard Section -->
+    <section id="leaderboard" class="hidden">
+        <h2>Leaderboard 🏆</h2>
+        <ul id="leaderboard-list"></ul>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="hidden">
+        <h2>About</h2>
+        <p>I’m Eng _Hana Elesawy 👩🏻‍💻, a student at the Faculty of Computers, Information, and Artificial Intelligence — Kafrelsheikh University.</p>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="hidden">
+        <h2>Let’s Get in Touch</h2>
+        <input type="text" placeholder="Name" id="contact-name">
+        <input type="email" placeholder="Email" id="contact-email">
+        <textarea placeholder="Message" id="contact-message"></textarea>
+        <button id="send-message">Send</button>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        Created by Eng _Hana Elesawy 👩🏻‍💻 — Created on November 1, 2025
+    </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
